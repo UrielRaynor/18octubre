@@ -1,0 +1,139 @@
+/* ============================================
+   APPLICATION FORM
+   ============================================ */
+
+.application-form-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   JOB INFO SECTION
+   ============================================ */
+
+.job-info-section {
+  margin-bottom: 2rem;
+}
+
+.job-info-section h2 {
+  font-size: 1.75rem;
+  color: var(--gray-900);
+  margin-bottom: 1rem;
+}
+
+.job-info-card {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  color: var(--white);
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.job-info-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--white);
+}
+
+.job-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  opacity: 0.95;
+}
+
+.company-name {
+  font-weight: 600;
+}
+
+.separator {
+  opacity: 0.6;
+}
+
+.location {
+  opacity: 0.9;
+}
+
+.job-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.job-tags .badge {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* ============================================
+   APPLICATION FORM
+   ============================================ */
+
+.application-form {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ============================================
+   REQUIREMENTS INFO
+   ============================================ */
+
+.requirements-info {
+  background-color: var(--gray-100);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  border-left: 4px solid var(--primary-color);
+}
+
+.requirements-info h4 {
+  color: var(--gray-900);
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.requirements-info ul {
+  list-style-position: inside;
+  color: var(--gray-700);
+  line-height: 1.8;
+  margin: 0;
+  padding: 0;
+}
+
+.requirements-info li {
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.requirements-info .text-muted {
+  margin: 0;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+  .application-form {
+    padding: 1.5rem;
+  }
+
+  .job-info-card {
+    padding: 1.5rem;
+  }
+
+  .job-meta {
+    flex-wrap: wrap;
+  }
+
+  .requirements-info {
+    padding: 1rem;
+  }
+}
